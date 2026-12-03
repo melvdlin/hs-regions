@@ -19,8 +19,6 @@ module Control.Monad.Trans.Region
       -- * Running regions
     , runRegionT
 
-    , RegionBaseControl
-
       -- * Duplication
     , Dup(dup)
 
